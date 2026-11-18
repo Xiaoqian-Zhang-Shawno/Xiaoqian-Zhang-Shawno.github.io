@@ -31,6 +31,8 @@ I am interested in algorithms that reason about volumetric structure and spatial
 
 ## Selected Publications
 
+- [Cross-Modal StateKV Injection for Communication in Multi-LLM Systems across Temporal Segments](/publication/2026-11-17-statekv/) — arXiv preprint; equal contribution
+
 - [MoMIL: Multi-order enhanced multiple instance learning for computational pathology](/publication/2026-03-01-momil/)
 - [VQPET: Leveraging Vector-quantized Codebook Prior for PET Image Synthesis](/publication/2026-01-23-vqpet/)
 - [Research Progress and Clinical Translation of Photoacoustic-ultrasound Fusion Imaging in Breast Cancer Diagnosis and Therapy](/publication/2025-11-10-photoacoustic-ultrasound-breast-cancer/)
